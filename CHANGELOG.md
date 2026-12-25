@@ -1,5 +1,11 @@
 # Changelog
 
+## [v1.7.12](https://github.com/k1LoW/octocov-go-test-bench/compare/v1.7.11...v1.7.12) - 2026-12-25
+
+### Other Changes
+- chore(deps): bump github.com/klauspost/compress from 1.19.2 to 1.20.2 by @dependabot[bot] in https://github.com/k1LoW/octocov-go-test-bench/pull/99
+- chore(deps): bump the dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/k1LoW/octocov-go-test-bench/pull/98
+
 ## [v1.7.11](https://github.com/k1LoW/octocov-go-test-bench/compare/v1.7.10...v1.7.11) - 2026-09-29
 
 ### Other Changes
